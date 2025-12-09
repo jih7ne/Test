@@ -1,0 +1,18 @@
+# Fichier d'environnement (NE JAMAIS COMMIT)
+.env
+
+# Dépendances Composer
+/vendor/
+
+# Logs
+*.log
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo

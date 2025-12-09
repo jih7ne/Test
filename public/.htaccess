@@ -1,0 +1,21 @@
+RewriteEngine On
+
+# Point d'entrée unique
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ /universitytech/public/index.php?url=$1 [QSA,L]
+
+# Options importantes
+Options -Indexes
+DirectoryIndex index.php
+
+# Sécurité
+<FilesMatch "\.(php|inc|sql)$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
+
+<Files "index.php">
+    Order Allow,Deny
+    Allow from all
+</Files>
